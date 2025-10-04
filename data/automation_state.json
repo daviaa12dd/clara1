@@ -1,0 +1,54 @@
+{
+  "isRunning": true,
+  "startedAt": "2025-10-04T10:59:03.689Z",
+  "lastExecutions": {
+    "1-tenant_a": {
+      "clientId": "1",
+      "tenantId": "tenant_a",
+      "lastRun": "2025-10-04T10:59:03.689Z",
+      "lastSuccess": "2025-10-04T10:59:03.689Z",
+      "lastError": null,
+      "consecutiveErrors": 0,
+      "totalExecutions": 133,
+      "totalNewClientsDetected": 0,
+      "totalEventsCreated": 0,
+      "status": "running"
+    },
+    "2-tenant_b": {
+      "clientId": "2",
+      "tenantId": "tenant_b",
+      "lastRun": "2025-10-04T10:59:03.690Z",
+      "lastSuccess": null,
+      "lastError": "Erro ao acessar Supabase para detecção de clientes",
+      "consecutiveErrors": 133,
+      "totalExecutions": 133,
+      "totalNewClientsDetected": 0,
+      "totalEventsCreated": 0,
+      "status": "error"
+    },
+    "3-tenant_c": {
+      "clientId": "3",
+      "tenantId": "tenant_c",
+      "lastRun": "2025-10-04T10:59:03.690Z",
+      "lastSuccess": null,
+      "lastError": "Erro ao acessar Supabase para detecção de clientes",
+      "consecutiveErrors": 133,
+      "totalExecutions": 133,
+      "totalNewClientsDetected": 0,
+      "totalEventsCreated": 0,
+      "status": "error"
+    }
+  },
+  "globalStats": {
+    "totalExecutions": 399,
+    "totalNewClientsDetected": 0,
+    "totalEventsCreated": 0,
+    "totalErrors": 266,
+    "uptime": 1
+  },
+  "settings": {
+    "detectionIntervalMinutes": 2,
+    "processingEnabled": true,
+    "maxRetries": 3
+  }
+}
